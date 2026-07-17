@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/slate_dark" />
+    <item
+        android:width="200dp"
+        android:height="200dp"
+        android:gravity="center"
+        android:drawable="@drawable/ic_launcher_foreground" />
+    <item
+        android:width="300dp"
+        android:height="60dp"
+        android:gravity="center_horizontal|bottom"
+        android:layout_marginBottom="80dp">
+        <vector
+            android:width="300dp"
+            android:height="60dp"
+            android:viewportWidth="300"
+            android:viewportHeight="60">
+            <text
+                android:fontFamily="sans-serif-black"
+                android:text="NUTRI AI"
+                android:textSize="36sp"
+                android:textColor="#CCFF00"
+                android:x="150"
+                android:y="44"
+                android:gravity="center_horizontal" />
+        </vector>
+    </item>
+</layer-list>

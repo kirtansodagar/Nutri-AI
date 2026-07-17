@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base App Theme (Material3 Dark) -->
+    <style name="Theme.MyApplication" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/emerald_mint</item>
+        <item name="colorPrimaryContainer">@color/emerald_mint_container</item>
+        <item name="colorSecondary">@color/deep_sky_blue</item>
+        <item name="colorSecondaryContainer">@color/deep_sky_blue_container</item>
+        <item name="colorTertiary">@color/amber_gold</item>
+        <item name="colorTertiaryContainer">@color/amber_gold_container</item>
+        <item name="colorError">@color/coral_red</item>
+        <item name="colorErrorContainer">@color/coral_red_container</item>
+        <item name="colorBackground">@color/slate_dark</item>
+        <item name="colorSurface">@color/card_slate</item>
+        <item name="colorSurfaceVariant">@color/slate_muted</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="colorOnTertiary">@color/black</item>
+        <item name="colorOnBackground">@color/white</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary_dark</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorOutline">@color/slate_muted</item>
+        <item name="colorOutlineVariant">@color/slate_muted</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+
+    <!-- Light Theme Variant -->
+    <style name="Theme.MyApplication.Light" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/emerald_mint</item>
+        <item name="colorPrimaryContainer">@color/emerald_mint_container</item>
+        <item name="colorSecondary">@color/deep_sky_blue</item>
+        <item name="colorSecondaryContainer">@color/deep_sky_blue_container</item>
+        <item name="colorTertiary">@color/amber_gold</item>
+        <item name="colorTertiaryContainer">@color/amber_gold_container</item>
+        <item name="colorError">@color/coral_red</item>
+        <item name="colorErrorContainer">@color/coral_red_container</item>
+        <item name="colorBackground">@color/white</item>
+        <item name="colorSurface">@color/slate_light</item>
+        <item name="colorSurfaceVariant">@color/slate_muted_light</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="colorOnTertiary">@color/black</item>
+        <item name="colorOnBackground">@color/black</item>
+        <item name="colorOnSurface">@color/black</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary_light</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorOutline">@color/slate_muted_light</item>
+        <item name="colorOutlineVariant">@color/slate_muted_light</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+
+    <!-- Splash Screen Theme (API 31+) -->
+    <style name="Theme.SplashScreen" parent="Theme.SplashScreen.IconBackground">
+        <item name="windowSplashScreenBackground">@color/slate_dark</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_animated_icon</item>
+        <item name="windowSplashScreenAnimationDuration">1000</item>
+        <item name="postSplashScreenTheme">@style/Theme.MyApplication</item>
+        <item name="android:windowSplashScreenBrandingImage">@drawable/splash_branding</item>
+    </style>
+
+    <!-- Fallback Splash Screen Theme (API < 31) -->
+    <style name="Theme.SplashScreen.Fallback" parent="Theme.MyApplication">
+        <item name="android:windowBackground">@drawable/splash_screen_fallback</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <!-- Dialog Themes -->
+    <style name="Theme.MyApplication.Dialog" parent="Theme.Material3.Dark.Dialog">
+        <item name="colorPrimary">@color/emerald_mint</item>
+        <item name="colorPrimaryContainer">@color/emerald_mint_container</item>
+        <item name="colorSurface">@color/card_slate</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.MyApplication.BottomSheet" parent="Theme.Material3.Dark.BottomSheetDialog">
+        <item name="colorPrimary">@color/emerald_mint</item>
+        <item name="colorSurface">@color/card_slate</item>
+        <item name="android:windowIsFloating">false</item>
+    </style>
+
+    <!-- Activity Transitions -->
+    <style name="Theme.MyApplication.Transitions" parent="Theme.MyApplication">
+        <item name="android:windowActivityTransitions">true</item>
+        <item name="android:windowEnterTransition">@android:transition/fade</item>
+        <item name="android:windowExitTransition">@android:transition/fade</item>
+        <item name="android:windowSharedElementEnterTransition">@android:transition/move</item>
+        <item name="android:windowSharedElementExitTransition">@android:transition/move</item>
+    </style>
+
+</resources>

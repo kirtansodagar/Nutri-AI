@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Theme - Cal AI Cosmic Palette -->
+    <color name="slate_dark">#FF000000</color>
+    <color name="card_slate">#FF0E0E10</color>
+    <color name="slate_muted">#FF27272A</color>
+    <color name="text_primary_dark">#FFFFFFFF</color>
+    <color name="text_secondary_dark">#FFA1A1AA</color>
+
+    <color name="emerald_mint">#FFCCFF00</color>
+    <color name="emerald_mint_container">#FF1A1A00</color>
+    <color name="emerald_mint_on">#FF000000</color>
+
+    <color name="neon_indigo">#FF38BDF8</color>
+    <color name="deep_sky_blue">#FF38BDF8</color>
+    <color name="deep_sky_blue_container">#FF001A2A</color>
+
+    <color name="amber_gold">#FFFB923C</color>
+    <color name="amber_gold_container">#FF2A1500</color>
+
+    <color name="coral_red">#FFF87171</color>
+    <color name="coral_red_container">#FF2A0000</color>
+
+    <color name="purple_indigo">#FF6366F1</color>
+    <color name="purple_indigo_container">#FF1A1A2E</color>
+
+    <!-- Light Theme Colors -->
+    <color name="slate_light">#FFF8FAFC</color>
+    <color name="slate_muted_light">#FFE2E8F0</color>
+    <color name="card_slate_light">#FFFFFFFF</color>
+    <color name="text_primary_light">#FF0F172A</color>
+    <color name="text_secondary_light">#FF64748B</color>
+
+    <color name="emerald_mint_light">#FF84CC16</color>
+    <color name="emerald_mint_container_light">#FFF0FDF4</color>
+
+    <color name="deep_sky_blue_light">#FF0EA5E9</color>
+    <color name="deep_sky_blue_container_light">#FFF0F9FF</color>
+
+    <color name="amber_gold_light">#FFF59E0B</color>
+    <color name="amber_gold_container_light">#FFFFF8E1</color>
+
+    <color name="coral_red_light">#FFEF4444</color>
+    <color name="coral_red_container_light">#FFFFF0F0</color>
+
+    <color name="purple_indigo_light">#FF6366F1</color>
+    <color name="purple_indigo_container_light">#FFEEF2FF</color>
+
+    <!-- System Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Semantic Colors (Light/Dark aware) -->
+    <color name="primary">#FFCCFF00</color>
+    <color name="primary_container">#FF1A1A00</color>
+    <color name="on_primary">#FF000000</color>
+
+    <color name="secondary">#FF38BDF8</color>
+    <color name="secondary_container">#FF001A2A</color>
+    <color name="on_secondary">#FF000000</color>
+
+    <color name="tertiary">#FFFB923C</color>
+    <color name="tertiary_container">#FF2A1500</color>
+    <color name="on_tertiary">#FF000000</color>
+
+    <color name="error">#FFF87171</color>
+    <color name="error_container">#FF2A0000</color>
+    <color name="on_error">#FF000000</color>
+
+    <color name="background">#FF000000</color>
+    <color name="on_background">#FFFFFFFF</color>
+
+    <color name="surface">#FF0E0E10</color>
+    <color name="surface_variant">#FF27272A</color>
+    <color name="on_surface">#FFFFFFFF</color>
+    <color name="on_surface_variant">#FFA1A1AA</color>
+
+    <color name="outline">#FF27272A</color>
+    <color name="outline_variant">#FF27272A</color>
+
+    <color name="inverse_surface">#FFF8FAFC</color>
+    <color name="inverse_on_surface">#FF0F172A</color>
+    <color name="inverse_primary">#FF84CC16</color>
+
+    <color name="shadow">#FF000000</color>
+    <color name="scrim">#FF000000</color>
+
+    <!-- Surface elevations -->
+    <color name="surface_1">#FF141418</color>
+    <color name="surface_2">#FF1A1A1F</color>
+    <color name="surface_3">#FF202026</color>
+    <color name="surface_4">#FF27272A</color>
+    <color name="surface_5">#FF2E2E34</color>
+</resources>

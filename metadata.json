@@ -1,0 +1,6 @@
+{
+  "name": "Cal AI",
+  "description": "Premium AI-powered Calorie and Nutrition tracker and Personal Diet Coach inspired by Cal AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

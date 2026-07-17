@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include domain="database" path="nutri_db" />
+    <include domain="sharedpref" path="nutri_prefs.xml" />
+    <include domain="sharedpref" path="nutri_prefs.xml.bak" />
+    <exclude domain="file" path="cache" />
+    <exclude domain="file" path="no_backup" />
+</full-backup-content>

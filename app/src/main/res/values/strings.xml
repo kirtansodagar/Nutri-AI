@@ -1,0 +1,322 @@
+<resources>
+    <!-- App Identity -->
+    <string name="app_name">Nutri AI</string>
+    <string name="app_name_short">Nutri AI</string>
+
+    <!-- Privacy & Compliance -->
+    <string name="privacy_policy_url">https://nutriai.app/privacy</string>
+    <string name="terms_of_service_url">https://nutriai.app/terms</string>
+    <string name="data_deletion_url">https://nutriai.app/delete-account</string>
+
+    <!-- API Keys (configured via secrets or BuildConfig) -->
+    <string name="supabase_url" translatable="false">https://jffmocnxgfbclpjwiwgu.supabase.co</string>
+    <string name="supabase_key" translatable="false">eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImpmZm1vY254Z2ZiY2xwandpd2d1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQyMTQ4MTUsImV4cCI6MjA5OTc5MDgxNX0.1okaV7IE2OKeDXFKtgAOpFZzMWKiAwRag3zQ6OrjrVk</string>
+    <string name="google_fit_api_key" translatable="false">YOUR_GOOGLE_FIT_API_KEY</string>
+    <string name="play_integrity_api_key" translatable="false">YOUR_PLAY_INTEGRITY_API_KEY</string>
+
+    <!-- App Shortcuts -->
+    <string name="shortcut_quick_log">Quick Log</string>
+    <string name="shortcut_quick_log_long">Quickly log food with AI</string>
+    <string name="shortcut_scan_food">Scan Food</string>
+    <string name="shortcut_scan_food_long">Scan meal with camera</string>
+    <string name="shortcut_log_weight">Log Weight</string>
+    <string name="shortcut_log_weight_long">Record body weight</string>
+    <string name="shortcut_water_log">Log Water</string>
+    <string name="shortcut_water_log_long">Track hydration</string>
+    <string name="shortcut_disabled">Feature unavailable</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome_title">Welcome to Nutri AI</string>
+    <string name="onboarding_welcome_subtitle">Your personal AI nutrition coach</string>
+    <string name="onboarding_feature_ai_title">AI Food Logging</string>
+    <string name="onboarding_feature_ai_desc">Describe meals in plain English or snap a photo - AI calculates nutrition instantly</string>
+    <string name="onboarding_feature_scan_title">Visual Food Scanner</string>
+    <string name="onboarding_feature_scan_desc">Point camera at your plate for detailed macro breakdown with portion estimates</string>
+    <string name="onboarding_feature_coach_title">AI Nutrition Coach</string>
+    <string name="onboarding_feature_coach_desc">Chat with your personal dietitian who knows your goals and history</string>
+    <string name="onboarding_feature_track_title">Smart Tracking</string>
+    <string name="onboarding_feature_track_desc">Weight trends, hydration, macros - all synced securely to cloud</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+
+    <!-- Auth -->
+    <string name="auth_title">Sign In to Nutri AI</string>
+    <string name="auth_subtitle">Sync your data securely across devices</string>
+    <string name="auth_email_hint">Email address</string>
+    <string name="auth_password_hint">Password</string>
+    <string name="auth_sign_in">Sign In</string>
+    <string name="auth_sign_up">Create Account</string>
+    <string name="auth_forgot_password">Forgot password?</string>
+    <string name="auth_or_continue_with">Or continue with</string>
+    <string name="auth_google">Google</string>
+    <string name="auth_apple">Apple</string>
+    <string name="auth_no_account">Don\'t have an account?</string>
+    <string name="auth_have_account">Already have an account?</string>
+    <string name="auth_terms_consent">By continuing, you agree to our %1$s and %2$s</string>
+    <string name="auth_terms">Terms of Service</string>
+    <string name="auth_privacy">Privacy Policy</string>
+    <string name="auth_error_invalid_credentials">Invalid email or password</string>
+    <string name="auth_error_network">Network error. Please try again.</string>
+    <string name="auth_error_email_exists">Account already exists</string>
+    <string name="auth_error_weak_password">Password must be at least 8 characters</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="dashboard_today">TODAY</string>
+    <string name="dashboard_go_to_today">Go to Today</string>
+    <string name="dashboard_calories_remaining">kcal left</string>
+    <string name="dashboard_daily_budget">Daily Budget</string>
+    <string name="dashboard_consumed">Consumed</string>
+    <string name="dashboard_macro_protein">Protein</string>
+    <string name="dashboard_macro_carbs">Carbs</string>
+    <string name="dashboard_macro_fat">Fat</string>
+    <string name="dashboard_water_log">Water Log</string>
+    <string name="dashboard_add_water">+250ml</string>
+    <string name="dashboard_remove_water">-250ml</string>
+    <string name="dashboard_weight_monitor">Body Weight Monitor</string>
+    <string name="dashboard_weight_current">Current</string>
+    <string name="dashboard_weight_remaining">Remaining</string>
+    <string name="dashboard_weight_goal_reached">Goal Reached! 🎉</string>
+    <string name="dashboard_log_weight">+ Log</string>
+    <string name="dashboard_weight_trend">Weight Trend</string>
+    <string name="dashboard_meals_today">Meals Today</string>
+    <string name="dashboard_no_meals">No meals logged yet</string>
+    <string name="dashboard_quick_describe">AI Quick Describe & Log</string>
+    <string name="dashboard_quick_describe_hint">e.g. 2 scrambled eggs with cheddar cheese and double slice wheat bread</string>
+    <string name="dashboard_quick_describe_analyze">Analyze & Log</string>
+    <string name="dashboard_quick_describe_analyzing">Analyzing…</string>
+    <string name="dashboard_meal_breakfast">Breakfast</string>
+    <string name="dashboard_meal_lunch">Lunch</string>
+    <string name="dashboard_meal_dinner">Dinner</string>
+    <string name="dashboard_meal_snack">Snack</string>
+    <string name="dashboard_sync_cloud">Sync with Cloud</string>
+    <string name="dashboard_syncing">Syncing…</string>
+    <string name="dashboard_sync_failed">Sync failed. Tap to retry.</string>
+    <string name="dashboard_synced">All synced</string>
+
+    <!-- Scan Screen -->
+    <string name="scan_title">Visual AI Scanner</string>
+    <string name="scan_subtitle">Snap or choose a meal photo to estimate nutrition</string>
+    <string name="scan_take_photo">Take Photo</string>
+    <string name="scan_upload_photo">Upload Photo</string>
+    <string name="scan_presets_title">No picture? Try a Meal Preset</string>
+    <string name="scan_preset_salmon">Grilled Salmon</string>
+    <string name="scan_preset_salmon_desc">Salmon fillet with broccoli and olive oil</string>
+    <string name="scan_preset_avocado_toast">Avocado Toast</string>
+    <string name="scan_preset_avocado_toast_desc">Sourdough bread, mashed avocado, poached egg</string>
+    <string name="scan_preset_burger">Double Cheeseburger</string>
+    <string name="scan_preset_burger_desc">Juicy double beef patty with fries</string>
+    <string name="scan_preset_smoothie">Acai Bowl</string>
+    <string name="scan_preset_smoothie_desc">Strawberry blueberry yogurt base with seeds</string>
+    <string name="scan_processing">NutriVision AI Pipeline Active</string>
+    <string name="scan_stage_preprocess">Image Preprocessing & Quality Check</string>
+    <string name="scan_stage_yolo">YOLO Detection: Identifying food bounds</string>
+    <string name="scan_stage_sam">SAM2 Segmentation: Mapping instance boundaries</string>
+    <string name="scan_stage_vlm">VLM Semantic Analysis (NutriVision v2)</string>
+    <string name="scan_stage_portion">Portion & Depth Volume Estimation</string>
+    <string name="scan_stage_nutrition">Nutrition Engine (IFCT/USDA DB Lookup)</string>
+    <string name="scan_stage_reasoning">Reasoning Layer Calibration</string>
+    <string name="scan_stage_compile">Structured JSON Compile & Dispatch</string>
+    <string name="scan_complete">AI Scan Complete</string>
+    <string name="scan_edit">✏️ Edit Details</string>
+    <string name="scan_save">Save to Dashboard</string>
+    <string name="scan_edit_name">Food Name</string>
+    <string name="scan_edit_quantity">Portion Size</string>
+    <string name="scan_edit_calories">Calories (kcal)</string>
+    <string name="scan_edit_protein">Protein (g)</string>
+    <string name="scan_edit_carbs">Carbs (g)</string>
+    <string name="scan_edit_fat">Fat (g)</string>
+    <string name="scan_edit_ingredients">Ingredients (comma-separated)</string>
+    <string name="scan_meal_category">Meal Category</string>
+    <string name="scan_feedback_title">Help Improve AI Accuracy</string>
+    <string name="scan_feedback_prompt">Was this estimate accurate?</string>
+    <string name="feedback_thumbs_up">Accurate</string>
+    <string name="feedback_thumbs_down">Needs Correction</string>
+    <string name="feedback_comments_hint">What should be corrected? (optional)</string>
+    <string name="feedback_submit">Submit Feedback</string>
+    <string name="feedback_thanks">Thanks! Your feedback calibrates future scans.</string>
+    <string name="scan_error_no_key">No Groq API Key found. Visual food scans are running in simulated demo mode. Paste your key on the Profile Screen or set it in AI Studio Secrets to enable live AI analysis.</string>
+    <string name="scan_error_generic">Could not identify any food in this image. Please capture a clear photo of your meal.</string>
+    <string name="scan_retry">Retry Scan</string>
+
+    <!-- Chat Coach -->
+    <string name="coach_title">AI Nutrition Coach</string>
+    <string name="coach_subtitle">Talk to log food or ask questions</string>
+    <string name="coach_clear_chat">Clear Chat</string>
+    <string name="coach_thinking">Coach is thinking…</string>
+    <string name="coach_input_hint">e.g. I had two bananas for breakfast</string>
+    <string name="coach_suggestion_protein">Give me some high-protein snacks 🍳</string>
+    <string name="coach_suggestion_low_carb">What\'s a fast low-carb dinner idea? 🥗</string>
+    <string name="coach_suggestion_log_lunch">I ate a chicken bowl for lunch!</string>
+    <string name="coach_suggestion_keto">Explain keto macro ratios simply 🥑</string>
+    <string name="coach_suggestion_cravings">How can I manage sweet cravings? 🍫</string>
+    <string name="coach_system_prefix">📝 System:</string>
+    <string name="coach_you">You</string>
+    <string name="coach_ai">AI Coach</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Nutri AI Premium Profile</string>
+    <string name="profile_subtitle">Active Target calculations synchronized</string>
+    <string name="profile_live_preview">Live Preview Targets</string>
+    <string name="profile_current_goals">Current Saved Goals</string>
+    <string name="profile_unsaved_changes">Unsaved changes previewed below</string>
+    <string name="profile_synchronized">✓ Synchronized</string>
+    <string name="profile_realtime_recalc">⚡ Real-time recalculation</string>
+    <string name="profile_calories">Calories</string>
+    <string name="profile_kcal">kcal</string>
+    <string name="profile_protein">Protein</string>
+    <string name="profile_carbs">Carbs</string>
+    <string name="profile_fat">Fat</string>
+    <string name="profile_biometrics">Physical Biometrics Profile</string>
+    <string name="profile_weight">Weight (kg)</string>
+    <string name="profile_height">Height (cm)</string>
+    <string name="profile_age">Age (years)</string>
+    <string name="profile_target_weight">Target Weight</string>
+    <string name="profile_gender">Biological Sex profile</string>
+    <string name="profile_gender_male">Male</string>
+    <string name="profile_gender_female">Female</string>
+    <string name="profile_goal">Primary Nutrition Objective</string>
+    <string name="profile_goal_weight_loss">Weight Loss</string>
+    <string name="profile_goal_maintain">Maintain</string>
+    <string name="profile_goal_muscle_gain">Muscle Gain</string>
+    <string name="profile_goal_deficit">Deficit (-500)</string>
+    <string name="profile_goal_balance">Balance (TDEE)</string>
+    <string name="profile_goal_surplus">Surplus (+350)</string>
+    <string name="profile_activity">Daily Activity Multiplier</string>
+    <string name="profile_activity_sedentary">Sedentary</string>
+    <string name="profile_activity_moderate">Moderate</string>
+    <string name="profile_activity_active">Active</string>
+    <string name="profile_activity_sedentary_desc">1.2x (Desk)</string>
+    <string name="profile_activity_moderate_desc">1.55x (Active)</string>
+    <string name="profile_activity_active_desc">1.725x (Athlete)</string>
+    <string name="profile_calc_breakdown">Auto-Calculation Breakdown (Mifflin-St Jeor Formula)</string>
+    <string name="profile_formula_bmr">BMR (Basal Metabolic Rate): %1$d kcal (Internal cellular organs consumption)</string>
+    <string name="profile_formula_tdee">TDEE (Total Expenditure): %1$d × %2$.2f (Activity multiplier) = %3$d kcal</string>
+    <string name="profile_formula_target">Recommended Calorie Target: %1$d kcal based on %2$s</string>
+    <string name="profile_save_button">Recalculate & Synchronize Targets</string>
+    <string name="profile_saved_toast">Profile updated and local Room database synced!</string>
+    <string name="profile_ai_optimization">AI Response Optimization</string>
+    <string name="profile_ai_optimization_desc">Customize the balance between response depth and speed. Enable Ultra-Low Latency to compress network payloads and bypass artificial step delays.</string>
+    <string name="profile_ai_standard">Standard Mode</string>
+    <string name="profile_ai_standard_desc">Full Quality VLM\nLlama 3.3 70B / 3.2 Vision</string>
+    <string name="profile_ai_low_latency">Low Latency</string>
+    <string name="profile_ai_low_latency_desc">Compressed Payload\nDistilled 8B Model\nSub-500ms target</string>
+    <string name="profile_api_keys">API Keys & Provider</string>
+    <string name="profile_gemini_key">Gemini API Key (Optional)</string>
+    <string name="profile_groq_key">Groq API Key (Optional)</string>
+    <string name="profile_provider_gemini">Gemini</string>
+    <string name="profile_provider_groq">Groq</string>
+    <string name="profile_api_key_visible">Show</string>
+    <string name="profile_api_key_hidden">Hide</string>
+    <string name="profile_test_connection">Test Connection</string>
+    <string name="profile_testing">Testing…</string>
+    <string name="profile_test_success">Connection successful! Using %1$s</string>
+    <string name="profile_test_error">Connection failed: %1$s</string>
+    <string name="profile_logout">Sign Out</string>
+    <string name="profile_delete_account">Delete Account</string>
+    <string name="profile_privacy_policy">Privacy Policy</string>
+    <string name="profile_terms">Terms of Service</string>
+    <string name="profile_version">Version %1$s (%2$d)</string>
+
+    <!-- Weight Dialog -->
+    <string name="dialog_weight_title">Log Body Weight</string>
+    <string name="dialog_weight_hint">Weight (kg)</string>
+    <string name="dialog_weight_save">Save</string>
+    <string name="dialog_weight_cancel">Cancel</string>
+
+    <!-- Manual Food Entry Dialog -->
+    <string name="dialog_manual_title">Add Food Manually</string>
+    <string name="dialog_manual_name">Food Name</string>
+    <string name="dialog_manual_meal">Meal Type</string>
+    <string name="dialog_manual_calories">Calories</string>
+    <string name="dialog_manual_protein">Protein (g)</string>
+    <string name="dialog_manual_carbs">Carbs (g)</string>
+    <string name="dialog_manual_fat">Fat (g)</string>
+    <string name="dialog_manual_quantity">Quantity</string>
+    <string name="dialog_manual_save">Add</string>
+    <string name="dialog_manual_cancel">Cancel</string>
+
+    <!-- Errors & Empty States -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">No internet connection. Check your connection and try again.</string>
+    <string name="error_unauthorized">Session expired. Please sign in again.</string>
+    <string name="error_not_found">Resource not found.</string>
+    <string name="error_server">Server error. Please try again later.</string>
+    <string name="error_rate_limited">Too many requests. Please wait a moment.</string>
+    <string name="empty_no_food_logs">No meals logged for this day</string>
+    <string name="empty_no_food_logs_desc">Tap the + button or use AI Quick Describe to log your first meal</string>
+    <string name="empty_no_weight_logs">No weight entries yet</string>
+    <string name="empty_no_weight_logs_desc">Tap + Log to record your first weight entry</string>
+    <string name="empty_no_chat_history">No conversation yet</string>
+    <string name="empty_no_chat_history_desc">Ask your AI coach anything about nutrition!</string>
+    <string name="empty_no_scan_results">No scan results</string>
+    <string name="empty_no_scan_results_desc">Take a photo or choose from gallery to scan food</string>
+
+    <!-- Permissions -->
+    <string name="permission_camera_rationale">Camera access is needed to scan food photos</string>
+    <string name="permission_notification_rationale">Notifications help you stay on track with reminders</string>
+    <string name="permission_location_rationale">Location helps find nearby healthy food options</string>
+    <string name="permission_activity_recognition_rationale">Activity recognition improves calorie burn estimates</string>
+
+    <!-- Accessibility -->
+    <string name="a11y_nav_dashboard">Dashboard</string>
+    <string name="a11y_nav_scan">AI Scanner</string>
+    <string name="a11y_nav_coach">AI Coach</string>
+    <string name="a11y_nav_profile">Profile</string>
+    <string name="a11y_calorie_ring">Calorie progress ring, %1$d of %2$d calories consumed</string>
+    <string name="a11y_macro_bar">%1$s progress, %2$.1f of %3$.1f grams</string>
+    <string name="a11y_weight_sparkline">Weight trend chart showing recent logs</string>
+    <string name="a11y_water_progress">Water intake, %1$d of %2$d milliliters</string>
+    <string name="a11y_food_item">%1$s, %2$s, %3$d calories</string>
+    <string name="a11y_delete_food">Delete %1$s</string>
+    <string name="a11y_delete_weight">Delete weight entry</string>
+
+    <!-- Settings / Preferences -->
+    <string name="pref_theme_title">Theme</string>
+    <string name="pref_theme_system">System Default</string>
+    <string name="pref_theme_dark">Dark</string>
+    <string name="pref_theme_light">Light</string>
+    <string name="pref_units_title">Units</string>
+    <string name="pref_units_metric">Metric (kg, cm)</string>
+    <string name="pref_units_imperial">Imperial (lb, in)</string>
+    <string name="pref_notifications_title">Notifications</string>
+    <string name="pref_notifications_meal_reminders">Meal Reminders</string>
+    <string name="pref_notifications_water_reminders">Water Reminders</string>
+    <string name="pref_notifications_weight_reminders">Weight Check-ins</string>
+    <string name="pref_sync_title">Cloud Sync</string>
+    <string name="pref_sync_auto">Auto Sync</string>
+    <string name="pref_sync_wifi_only">Wi-Fi Only</string>
+
+    <!-- Export / Backup -->
+    <string name="export_title">Export Data</string>
+    <string name="export_csv">Export as CSV</string>
+    <string name="export_pdf">Export as PDF Report</string>
+    <string name="export_success">Data exported to Downloads folder</string>
+    <string name="export_error">Failed to export data</string>
+
+    <!-- Widgets -->
+    <string name="widget_title">Nutri AI</string>
+    <string name="widget_calories_left">%1$d kcal left</string>
+    <string name="widget_macros">P:%1$.0f C:%2$.0f F:%3$.0f</string>
+    <string name="widget_water">%1$d/%2$d ml</string>
+    <string name="widget_tap_to_log">Tap to log</string>
+
+    <!-- In-App Review -->
+    <string name="review_prompt_title">Enjoying Nutri AI?</string>
+    <string name="review_prompt_message">Your feedback helps us improve. Rate us on the Play Store?</string>
+    <string name="review_prompt_rate">Rate Now</string>
+    <string name="review_prompt_later">Later</string>
+    <string name="review_prompt_never">No Thanks</string>
+
+    <!-- Play Integrity -->
+    <string name="integrity_error_title">Security Check Failed</string>
+    <string name="integrity_error_message">This app requires a genuine, unmodified installation from the Play Store.</string>
+    <string name="integrity_error_retry">Retry</string>
+
+    <!-- Debug / Dev -->
+    <string name="debug_menu">Debug Menu</string>
+    <string name="debug_clear_data">Clear All Data</string>
+    <string name="debug_test_notification">Test Notification</string>
+    <string name="debug_test_crash">Test Crash</string>
+</resources>

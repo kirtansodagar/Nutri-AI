@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-07-17T20:02:17.548Z",
+  "projectRoot": "F:\\ruflo\\NutriAI",
+  "structure": {
+    "hasPackageJson": false,
+    "hasTsConfig": false,
+    "hasClaudeConfig": false,
+    "hasClaudeFlow": true
+  },
+  "scannedAt": 1784318537548
+}

@@ -1,0 +1,33 @@
+[2026-07-17T19:47:17.534Z] [INFO] AI workers disabled (default) - all workers run local-only. Enable with `daemon start --headless`, daemon.aiWorkers.enabled=true, or RUFLO_DAEMON_AI_WORKERS=1 (#2661)
+[2026-07-17T19:47:17.535Z] [INFO] Scheduled map (interval: 900s, first run in 0s)
+[2026-07-17T19:47:17.535Z] [INFO] Scheduled audit (interval: 600s, first run in 120s)
+[2026-07-17T19:47:17.536Z] [INFO] Scheduled optimize (interval: 900s, first run in 240s)
+[2026-07-17T19:47:17.536Z] [INFO] Scheduled consolidate (interval: 1800s, first run in 360s)
+[2026-07-17T19:47:17.536Z] [INFO] Scheduled testgaps (interval: 1200s, first run in 480s)
+[2026-07-17T19:47:17.536Z] [INFO] Scheduled backup (interval: 86400s, first run in 600s)
+[2026-07-17T19:47:17.537Z] [INFO] Scheduled harness (interval: 21600s, first run in 720s)
+[2026-07-17T19:47:17.537Z] [INFO] Lifecycle monitor active (workspace-removal, ttl=43200s)
+[2026-07-17T19:47:17.539Z] [INFO] Daemon started (PID: 16920, CPUs: 20, workers: 7, maxCpuLoad: 16, minFreeMemoryPercent: 10%)
+[2026-07-17T19:47:17.541Z] [INFO] Starting worker: map (1/2 concurrent)
+[2026-07-17T19:47:17.542Z] [INFO] Worker map completed in 2ms
+[2026-07-17T19:49:17.544Z] [INFO] Starting worker: audit (1/2 concurrent)
+[2026-07-17T19:49:17.545Z] [INFO] Worker audit completed in 3ms
+[2026-07-17T19:51:17.551Z] [INFO] Starting worker: optimize (1/2 concurrent)
+[2026-07-17T19:51:17.552Z] [INFO] Worker optimize completed in 3ms
+[2026-07-17T19:53:17.550Z] [INFO] Starting worker: consolidate (1/2 concurrent)
+[2026-07-17T19:53:17.551Z] [INFO] Consolidate worker: distillation skipped (no-db)
+[2026-07-17T19:53:17.552Z] [INFO] Worker consolidate completed in 3ms
+[2026-07-17T19:55:17.542Z] [INFO] Starting worker: testgaps (1/2 concurrent)
+[2026-07-17T19:55:17.543Z] [INFO] Worker testgaps completed in 3ms
+[2026-07-17T19:57:17.551Z] [INFO] Starting worker: backup (1/2 concurrent)
+[2026-07-17T19:57:17.554Z] [INFO] Worker backup completed in 12ms
+[2026-07-17T19:59:17.540Z] [INFO] Starting worker: harness (1/2 concurrent)
+[2026-07-17T19:59:17.546Z] [INFO] Starting worker: audit (2/2 concurrent)
+[2026-07-17T19:59:17.547Z] [INFO] Worker audit completed in 2ms
+[2026-07-17T19:59:17.559Z] [INFO] Worker harness completed in 20ms
+[2026-07-17T20:02:17.547Z] [INFO] Starting worker: map (1/2 concurrent)
+[2026-07-17T20:02:17.548Z] [INFO] Worker map completed in 2ms
+[2026-07-17T20:06:17.570Z] [INFO] Starting worker: optimize (1/2 concurrent)
+[2026-07-17T20:06:17.571Z] [INFO] Worker optimize completed in 2ms
+[2026-07-17T20:09:17.553Z] [INFO] Starting worker: audit (1/2 concurrent)
+[2026-07-17T20:09:17.558Z] [INFO] Worker audit completed in 7ms
